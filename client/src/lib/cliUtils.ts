@@ -32,21 +32,21 @@ export const personalData = () => [
   export const getProjectDetails = (name: string): string[] => {
     const projects: Record<string, string[]> = {
       sanchaya: [
-        `Sanchaya (Web + Mobile Platform)`,
-        `→ Smart Inventory & Spoilage Optimization System`,
-        `→ Built using React.js, React Native, Node.js, PostgreSQL, Facebook Prophet`,
+        `Sanchaya (Sustainable Retail Supply Chain Optimizer)`,
+        `→ Full-stack supply chain platform to reduce food spoilage via demand forecasting and replenishment simulation`,
+        `→ Built using React Native, React.js, Express.js, Node.js, PostgreSQL, AWS, Firebase, Facebook Prophet`,
         ``,
         `Features:`,
-        `- AI-based demand forecasting`,
-        `- Spoilage simulation modeling`,
-        `- Optimized inventory routing`,
-        `- Admin and store dashboards`,
-        `- PWA-compatible mobile support`,
+        `- Median-ensemble forecaster (Prophet + moving-average baselines)`,
+        `- FIFO shelf-life simulation`,
+        `- React Native app and React.js dashboard`,
+        `- JWT-secured model runs with input validation and rate limiting`,
+        `- 35 tests with GitHub Actions CI`,
         ``,
         `Highlights:`,
-        `- Centralized control simulation`,
-        `- Accurate spoilage prediction`,
-        `- Scalable architecture`,
+        `- Cut spoilage 62% vs. Prophet alone on 20 held-out products at a 95% fill rate`,
+        `- Cut spoilage 85% vs. static deliveries`,
+        `- Deployed on AWS EC2 with PostgreSQL on Amazon RDS and a Firebase-hosted frontend`,
         `- Live Link:`,
         `  https://sanchaya-web.web.app/`,
       ],
@@ -70,21 +70,21 @@ export const personalData = () => [
       ],
       echoes: [
         `Echoes (Mobile App)`,
-        `→ AI-Powered Landmark Exploration Mobile App`,
-        `→ Built using React Native, MongoDB, Node.js, Express.js, Google Maps API, OpenAI API`,
+        `→ AI-Powered Landmark Exploration App`,
+        `→ Built using React Native, GPT-4, Google Maps API, MongoDB, OpenAI API`,
         ``,
         `Features:`,
-        `- Real-time landmark detection using geolocation`,
-        `- AI-generated descriptions via GPT-4`,
-        `- Interactive quizzes and badge system`,
-        `- Google Maps integration`,
-        `- Offline caching for visited locations`,
+        `- GPS-aware app generating real-time, site-specific landmark stories with GPT-4 and geolocation`,
+        `- Google Maps API and MongoDB for live tracking and personalized travel logs`,
+        `- AI response caching layer to reduce redundant OpenAI API calls`,
+        `- Gamification: quizzes, badges, and nearby-landmark detection`,
+        `- Location-based backend APIs for scalable content delivery`,
         ``,
         `Highlights:`,
-        `- Gamified exploration experience`,
-        `- Cross-platform support`,
-        `- Smart fallback to city info`,
-        `- Badge system for achievements`
+        `- Caching strategies that improve response efficiency`,
+        `- Optimized database query design`,
+        `- Quizzes, badges, and nearby-landmark detection`,
+        `- Personalized travel logs from live location tracking`
       ],
       cookie: [
         `Cookie (AI Chatbot)`,
@@ -122,21 +122,20 @@ export const personalData = () => [
       ],
       aurex: [
         `Aurex (Stock Portfolio Intelligence Platform)`,
-        `→ Full-stack platform for portfolio management, holdings tracking, and ML-driven analytics`,
-        `→ Built using Angular, TypeScript, Go, Gorilla Mux, PostgreSQL, Python, Docker, CI/CD`,
+        `→ Full-stack portfolio intelligence platform with Go (Gorilla Mux) REST APIs, Angular/TypeScript frontend, and PostgreSQL`,
+        `→ Built using Go, Angular, PostgreSQL, TypeScript, Python, Docker, Cypress`,
         ``,
         `Features:`,
-        `- User authentication (JWT)`,
-        `- Portfolio management`,
-        `- Holdings tracking`,
-        `- Portfolio analytics`,
-        `- ML-based insights`,
+        `- JWT-based authentication`,
+        `- Layered API architecture separating routing, business logic, and data access`,
+        `- Normalized PostgreSQL schema for portfolios and holdings`,
+        `- Python-based ML microservice for portfolio analytics`,
+        `- Go unit tests and Cypress end-to-end tests`,
         ``,
         `Highlights:`,
-        `- Modular Go REST API architecture`,
-        `- Angular frontend with PostgreSQL backend`,
-        `- Python ML service integration`,
-        `- Docker & CI/CD deployment pipeline`,
+        `- Clean modular design for independent testing and maintainability`,
+        `- Containerized services with Docker`,
+        `- CI/CD pipeline with Go unit tests and Cypress end-to-end tests`,
         `- GitHub:`,
         `  https://github.com/aroravittesh/wealthscope`,
       ]
@@ -147,10 +146,10 @@ export const personalData = () => [
   
   
   export const skills = () => [
-    'Languages: C++, JavaScript, TypeScript, Python, Java',
-    'Frameworks: React.js, React Native, Node.js, Express.js, Next.js, Tailwind',
+    'Languages: C++, JavaScript, TypeScript, Python, Java, Go',
+    'Frameworks: React.js, React Native, Node.js, Express.js, Next.js, Angular, Tailwind',
     'Databases: MySQL, MongoDB, PostgreSQL',
-    'Cloud & Tools: AWS, GCP, Git, GitHub, VS Code, MS Office',
+    'Cloud & Tools: AWS, GCP, Git, GitHub, VS Code, Postman, MS Office',
     'AI & Agentic Systems: LangChain, LangGraph, RAG, AI Agents, Tool Calling, MCP',
     'Expertise: DSA, OOPS, SE, OS, REST APIs, ML Basics'
   ];
@@ -168,7 +167,7 @@ export const personalData = () => [
     '🎓 MS in Computer Science',
     'University of Florida — January 2026 to December 2027',
     'Gainesville, Florida, United States',
-    'GPA: 3.77',
+    'GPA: 3.9',
     '',
     '🎓 B.Tech in Computer Science Engineering',
     'Bennett University — Sep 2022 to Jun 2026',
@@ -179,8 +178,9 @@ export const personalData = () => [
   ];  
   
   export const extras = () => [
-    'FullStack BU – Core Member',
-    'Managed yearly tech fest i-Cosmic at Bennett University'
+    'FullStack BU – Core Member & Mentor',
+    'Bennett University | February 2023 – January 2025',
+    'Organized i-Cosmic, coordinated developer workshops and hackathon events for 500+ attendees, and mentored juniors on React.js and Node.js'
   ];
   
   export const contact = () => [

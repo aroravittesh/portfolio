@@ -131,6 +131,26 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
         bg: "bg-blue-400/20",
         text: "text-blue-400",
         border: "border-blue-400/30"
+      },
+      "AWS": {
+        bg: "bg-orange-400/20",
+        text: "text-orange-400",
+        border: "border-orange-400/30"
+      },
+      "Firebase": {
+        bg: "bg-yellow-400/20",
+        text: "text-yellow-400",
+        border: "border-yellow-400/30"
+      },
+      "GPT-4": {
+        bg: "bg-purple-400/20",
+        text: "text-purple-400",
+        border: "border-purple-400/30"
+      },
+      "Cypress": {
+        bg: "bg-emerald-400/20",
+        text: "text-emerald-400",
+        border: "border-emerald-400/30"
       }
     };
   

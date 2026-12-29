@@ -88,21 +88,23 @@ const Extracurricular = () => {
       >
         <div className="glass-dark rounded-2xl p-8">
           <h3 className="text-2xl font-bold font-orbitron tracking-wider gradient-text">
-            FullStack BU – Core Member
+            FullStack BU – Core Member & Mentor
           </h3>
           <p className="text-gray-300 text-sm font-medium mt-2">
             Bennett University, Greater Noida, UP, India
           </p>
           <p className="text-gray-400 text-sm mt-1">
-            February 2023 – August 2023
+            February 2023 – January 2025
           </p>
           <ul className="list-disc list-inside mt-4 space-y-1 text-gray-300 text-sm">
             <li>
-              Core team member in FullStack BU club at Bennett University.
+              Organized i-Cosmic, Bennett University’s annual tech fest.
             </li>
             <li>
-              Managed and participated in organizing team for yearly tech fest
-              of Bennett University called i-Cosmic.
+              Coordinated developer workshops and hackathon events for 500+ attendees.
+            </li>
+            <li>
+              Mentored juniors on React.js and Node.js development.
             </li>
           </ul>
         </div>

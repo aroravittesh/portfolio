@@ -41,7 +41,7 @@ const Education = () => {
             Gainesville, Florida, United States
           </p>
           <p className="text-gray-300 text-sm mt-1">
-            GPA: 3.77
+            GPA: 3.9
           </p>
         </div>
 

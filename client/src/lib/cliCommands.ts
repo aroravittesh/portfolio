@@ -61,7 +61,7 @@ import {
       case 'contact':
         return contact();
       case 'get-resume':
-        return ['📄 Resume: https://drive.google.com/file/d/1g4BI788ggS4YQl51LuT2C37bnnfRtsRJ/view?usp=sharing'];
+        return ['📄 Resume: https://drive.google.com/file/d/1rJ0QWlfvLeA60t02Zzl1Qi9iqExG0p-M/view?pli=1'];
       case 'get-github':
         return ['🔗 GitHub: https://github.com/aroravittesh'];
       case 'get-linkedin':

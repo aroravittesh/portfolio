@@ -13,7 +13,7 @@ export const PERSONAL_INFO = {
   linkedIn: "https://linkedin.com/in/vittesh-arora",
   github: "https://github.com/aroravittesh",
   leetcode: "https://leetcode.com/u/vittesharora",
-  resume: "https://drive.google.com/file/d/1g4BI788ggS4YQl51LuT2C37bnnfRtsRJ/view?usp=sharing"
+  resume: "https://drive.google.com/file/d/1rJ0QWlfvLeA60t02Zzl1Qi9iqExG0p-M/view?pli=1"
 };
 
 export const TYPING_TEXTS = [
@@ -33,6 +33,7 @@ export const SKILLS = [
       { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
       { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
       { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
+      { name: "Go", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" },
     ],
   },
   {
@@ -58,6 +59,10 @@ skills: [
   { 
     name: "Next.js", 
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" 
+  },
+  { 
+    name: "Angular", 
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" 
   },
   { 
     name: "HTML", 
@@ -119,6 +124,10 @@ skills: [
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
   },
   {
+    name: "Postman",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
+  },
+  {
     name: "MS Office",
     icon: "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/microsoftoffice.svg"
   }
@@ -175,21 +184,22 @@ export const PROJECTS = [
   {
   id: "sanchaya",
   title: "Sanchaya",
-  subtitle: "Smart Inventory & Spoilage Optimization for Sustainable Retail",
-  description: "A production-grade sustainability platform designed to minimize food spoilage in retail chains by using AI-powered demand forecasting and optimized inventory routing. Built for real-world scalability with centralized control and intelligent decision-making.",
+  subtitle: "Sustainable Retail Supply Chain Optimizer",
+  description: "A full-stack supply chain platform that reduces food spoilage through demand forecasting and replenishment simulation across retail stores. Deployed on AWS EC2 with PostgreSQL on Amazon RDS and a Firebase-hosted frontend.",
   image: "https://plus.unsplash.com/premium_photo-1681433396703-04f3879c9831?auto=format&blend=000000&blend-alpha=10&blend-mode=normal&blend-w=1&crop=faces%2Cedges&fit=crop&h=630&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzE3Mjk1Mjc2fA&ixlib=rb-4.0.3&mark=https%3A%2F%2Fimages.unsplash.com%2Fopengraph%2Flogo.png&mark-align=top%2Cleft&mark-pad=50&mark-w=64&q=60&w=1200",
-  technologies: ["React.js", "React Native", "Node.js", "PostgreSQL", "Facebook Prophet"],
+  technologies: ["React Native", "React.js", "Express.js", "PostgreSQL", "Node.js", "AWS", "Firebase", "Facebook Prophet"],
   features: [
-    "Store-level demand forecasting",
-    "Spoilage simulation and tracking",
-    "Smart distribution route optimization",
-    "Admin and employee dashboards",
-    "Mobile-friendly PWA support"
+    "Median-ensemble forecaster using Prophet and moving-average baselines",
+    "FIFO shelf-life simulation for replenishment planning",
+    "React Native app and React.js dashboard",
+    "JWT-secured model runs with input validation and rate limiting",
+    "35 tests with GitHub Actions CI"
   ],
   highlights: [
-    "AI-powered perishable inventory planning",
-    "Centralized inventory control simulation",
-    "Cross-platform (Web + Mobile) architecture"
+    "Cut spoilage 62% vs. Prophet alone on 20 held-out products at a 95% fill rate",
+    "Cut spoilage 85% vs. static deliveries",
+    "AWS EC2 deployment with PostgreSQL on Amazon RDS",
+    "Firebase-hosted frontend"
   ],
   category: "Sustainability",
   color: "teal",
@@ -222,22 +232,22 @@ export const PROJECTS = [
   {
     id: "echoes",
     title: "Echoes",
-    subtitle: "AI-Powered Landmark Exploration Mobile App",
-    description: "An innovative mobile application that revolutionizes landmark exploration using GPT-4 and real-time geolocation to generate contextual, site-specific descriptions and interactive experiences.",
+    subtitle: "AI-Powered Landmark Exploration App",
+    description: "A GPS-aware mobile app that uses GPT-4 and geolocation to generate real-time, site-specific landmark stories. Integrates Google Maps API and MongoDB for live tracking and personalized travel logs.",
     image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
-    technologies: ["React Native", "MongoDB", "Node.js", "Express.js", "Google Maps API", "OpenAI API"],
+    technologies: ["React Native", "GPT-4", "Google Maps API", "MongoDB", "OpenAI API"],
     features: [
-      "Real-time landmark detection using geolocation",
-      "AI-generated descriptions via GPT-4",
-      "Interactive quizzes and achievement system",
-      "Google Maps integration for navigation",
-      "Offline caching for visited locations"
+      "Real-time, site-specific landmark stories via GPT-4 and geolocation",
+      "Google Maps API and MongoDB for live tracking and personalized travel logs",
+      "AI response caching layer to reduce redundant OpenAI API calls",
+      "Gamification with quizzes, badges, and nearby-landmark detection",
+      "Location-based backend APIs for scalable content delivery"
     ],
     highlights: [
-      "Gamified exploration experience",
-      "Cross-platform mobile compatibility", 
-      "Intelligent fallback to city information",
-      "Achievement badge system"
+      "Caching strategies that improve response efficiency",
+      "Optimized database query design for faster content delivery",
+      "Quizzes, badges, and nearby-landmark detection",
+      "Personalized travel logs from live location tracking"
     ],
     category: "Mobile App",
     color: "cyan"
@@ -292,21 +302,21 @@ export const PROJECTS = [
     id: "aurex",
     title: "Aurex",
     subtitle: "Stock Portfolio Intelligence Platform",
-    description: "A full-stack Stock Portfolio Intelligence Platform demonstrating real-world software engineering — modular Go REST APIs, Angular frontend, PostgreSQL, and Python ML services for portfolio management, holdings tracking, and data-driven analytics.",
+    description: "A full-stack portfolio intelligence platform with a Go (Gorilla Mux) REST API backend, Angular/TypeScript frontend, and a normalized PostgreSQL schema for tracking user portfolios and holdings.",
     image: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=400&q=80&crop=entropy&cs=tinysrgb",
-    technologies: ["Angular", "TypeScript", "Go", "PostgreSQL", "Python", "Docker"],
+    technologies: ["Go", "Angular", "PostgreSQL", "TypeScript", "Python", "Docker", "Cypress"],
     features: [
-      "User authentication with JWT",
-      "Portfolio and holdings management",
-      "Portfolio performance analytics",
-      "ML-based portfolio insights",
-      "Modular REST API architecture"
+      "JWT-based authentication",
+      "Layered API architecture separating routing, business logic, and data access",
+      "Normalized PostgreSQL schema for portfolios and holdings",
+      "Python-based ML microservice for portfolio analytics",
+      "Go unit tests and Cypress end-to-end tests"
     ],
     highlights: [
-      "Production-style system design with clean Go backend",
-      "Angular frontend with scalable component architecture",
-      "PostgreSQL relational database with structured schema",
-      "Docker, CI/CD, and Cypress-tested deployment pipeline"
+      "Clean modular design for independent testing and maintainability",
+      "Containerized services with Docker",
+      "CI/CD pipeline with Go unit tests and Cypress end-to-end tests",
+      "Angular/TypeScript frontend with Go (Gorilla Mux) REST APIs"
     ],
     category: "FinTech",
     color: "emerald"

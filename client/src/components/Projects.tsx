@@ -44,6 +44,10 @@ export default function Projects() {
       "Go": "cyan-400",
       "Python": "yellow-400",
       "Docker": "blue-400",
+      "AWS": "orange-400",
+      "Firebase": "yellow-400",
+      "GPT-4": "purple-400",
+      "Cypress": "emerald-400",
     };
   
     return colors[tech] || "gray-400";

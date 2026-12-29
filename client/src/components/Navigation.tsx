@@ -73,7 +73,7 @@ export default function Navigation({ isOpen, setIsOpen }: NavigationProps) {
 
             {/* Resume Button */}
             <a
-              href="https://drive.google.com/file/d/1g4BI788ggS4YQl51LuT2C37bnnfRtsRJ/view?usp=sharing"
+              href="https://drive.google.com/file/d/1rJ0QWlfvLeA60t02Zzl1Qi9iqExG0p-M/view?pli=1"
               target="_blank"
               rel="noopener noreferrer"
               className="block bg-cosmic-cyan text-white text-center px-4 py-2 rounded-md hover:bg-cosmic-cyan/80 transition-colors duration-300 text-sm font-medium mt-4"
